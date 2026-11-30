@@ -1,0 +1,5 @@
+name = "PEqNP"
+defaultTargets = ["PEqNP"]
+
+[[lean_lib]]
+name = "PEqNP"
