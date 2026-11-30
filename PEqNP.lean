@@ -1,10 +1,9 @@
 /-!
 # P = NP
 
-Main theorem: for n = 1, p = np.
+Main theorem: for n = 1, p = np, for every p (including p = 0).
 
-The general case n ≠ 1 is left as an exercise. (A previous version claimed
-p ≠ np for all n ≠ 1; the referee observed p = 0. We do not discuss p = 0.)
+The general case n ≠ 1 is left as an exercise.
 -/
 
 /-- P = NP (n = 1). -/
